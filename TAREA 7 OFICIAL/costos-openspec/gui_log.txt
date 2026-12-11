@@ -1,0 +1,74 @@
+gui_log.txt - inicio de la GUI (ruta: C:\Users\Aspire 3\OneDrive\Escritorio\ITLA\PROGRAMACIÓN\costos-openspec\gui_log.txt)
+OK    InitCommonControlsEx dwICC=ICC_WIN95_CLASSES (0x000000FF)
+OK    CreateWindowExA clase=BUTTON titulo=Vehiculos id=1001 hwnd=0000000000270848
+OK    CreateWindowExA clase=BUTTON titulo=Combustibles id=1002 hwnd=00000000001808AE
+OK    CreateWindowExA clase=BUTTON titulo=Calcular viaje id=1003 hwnd=00000000000C091E
+OK    CreateWindowExA clase=STATIC titulo= id=-1 hwnd=00000000005007A0
+OK    CreateWindowExA clase=SysListView32 titulo= id=1200 hwnd=00000000004B0334
+OK    CreateWindowExA clase=BUTTON titulo=Nuevo id=1219 hwnd=0000000000060968
+OK    CreateWindowExA clase=BUTTON titulo=Guardar id=1220 hwnd=0000000000270870
+OK    CreateWindowExA clase=BUTTON titulo=Borrar id=1221 hwnd=00000000003508A4
+OK    CreateWindowExA clase=STATIC titulo=Seleccione una fila para editarla. id=-1 hwnd=00000000003A06B6
+OK    CreateWindowExA clase=BUTTON titulo=Datos generales id=-1 hwnd=00000000000808C2
+OK    CreateWindowExA clase=STATIC titulo=Placa id=-1 hwnd=00000000003007EA
+OK    CreateWindowExA clase=EDIT titulo= id=1201 hwnd=00000000002E080E
+OK    CreateWindowExA clase=STATIC titulo=Marca id=-1 hwnd=0000000000240074
+OK    CreateWindowExA clase=EDIT titulo= id=1202 hwnd=00000000002E0702
+OK    CreateWindowExA clase=STATIC titulo=Modelo id=-1 hwnd=0000000000430068
+OK    CreateWindowExA clase=EDIT titulo= id=1203 hwnd=00000000003207D4
+OK    CreateWindowExA clase=STATIC titulo=Anio id=-1 hwnd=000000000035084C
+OK    CreateWindowExA clase=EDIT titulo= id=1204 hwnd=00000000002C0866
+OK    CreateWindowExA clase=STATIC titulo=Combustible id=-1 hwnd=00000000000D085A
+OK    CreateWindowExA clase=COMBOBOX titulo= id=1205 hwnd=00000000002A0872
+OK    CreateWindowExA clase=BUTTON titulo=Rendimiento y uso id=-1 hwnd=00000000002408AA
+OK    CreateWindowExA clase=STATIC titulo=Km/gal ciudad id=-1 hwnd=00000000000A08B6
+OK    CreateWindowExA clase=EDIT titulo= id=1206 hwnd=00000000001D08BC
+OK    CreateWindowExA clase=STATIC titulo=Km/gal carretera id=-1 hwnd=00000000000708CC
+OK    CreateWindowExA clase=EDIT titulo= id=1207 hwnd=00000000000B08D6
+OK    CreateWindowExA clase=STATIC titulo=Km anuales esperados id=-1 hwnd=00000000000708D8
+OK    CreateWindowExA clase=EDIT titulo= id=1208 hwnd=00000000000708DA
+OK    CreateWindowExA clase=BUTTON titulo=Costos fijos id=-1 hwnd=00000000000708DC
+OK    CreateWindowExA clase=STATIC titulo=Seguro/ano id=-1 hwnd=00000000000708E4
+OK    CreateWindowExA clase=EDIT titulo= id=1209 hwnd=00000000000708E8
+OK    CreateWindowExA clase=STATIC titulo=Matricula/ano id=-1 hwnd=00000000000908F2
+OK    CreateWindowExA clase=EDIT titulo= id=1210 hwnd=00000000000B0918
+OK    CreateWindowExA clase=STATIC titulo=Precio compra id=-1 hwnd=0000000000070920
+OK    CreateWindowExA clase=EDIT titulo= id=1211 hwnd=00000000000A0922
+OK    CreateWindowExA clase=STATIC titulo=Valor residual id=-1 hwnd=0000000000070924
+OK    CreateWindowExA clase=EDIT titulo= id=1212 hwnd=0000000000080926
+OK    CreateWindowExA clase=STATIC titulo=Vida util id=-1 hwnd=000000000008092A
+OK    CreateWindowExA clase=EDIT titulo= id=1213 hwnd=00000000000A0928
+OK    CreateWindowExA clase=STATIC titulo=Limpieza/mes id=-1 hwnd=000000000007092E
+OK    CreateWindowExA clase=EDIT titulo= id=1214 hwnd=000000000008092C
+OK    CreateWindowExA clase=STATIC titulo=Imprevistos/ano id=-1 hwnd=0000000000070930
+OK    CreateWindowExA clase=EDIT titulo= id=1216 hwnd=0000000000080932
+OK    CreateWindowExA clase=BUTTON titulo=Costos variables id=-1 hwnd=0000000000060936
+OK    CreateWindowExA clase=STATIC titulo=Mantenimiento/km id=-1 hwnd=0000000000060934
+OK    CreateWindowExA clase=EDIT titulo= id=1215 hwnd=000000000006093A
+OK    CreateWindowExA clase=STATIC titulo=Neumaticos/km id=-1 hwnd=000000000006093C
+OK    CreateWindowExA clase=EDIT titulo= id=1217 hwnd=0000000000060940
+OK    CreateWindowExA clase=STATIC titulo=Pesado cada 100000 km id=-1 hwnd=000000000006093E
+OK    CreateWindowExA clase=EDIT titulo= id=1218 hwnd=0000000000060942
+OK    CreateWindowExA clase=SysListView32 titulo= id=1100 hwnd=0000000000060944
+OK    CreateWindowExA clase=STATIC titulo=Nombre id=-1 hwnd=000000000006094A
+OK    CreateWindowExA clase=EDIT titulo= id=1101 hwnd=0000000000210864
+OK    CreateWindowExA clase=STATIC titulo=Precio por galon id=-1 hwnd=00000000004406B2
+OK    CreateWindowExA clase=EDIT titulo= id=1102 hwnd=00000000000908DE
+OK    CreateWindowExA clase=BUTTON titulo=Nuevo id=1103 hwnd=00000000002508B2
+OK    CreateWindowExA clase=BUTTON titulo=Guardar id=1104 hwnd=00000000001608A6
+OK    CreateWindowExA clase=BUTTON titulo=Borrar id=1105 hwnd=00000000000A0958
+OK    CreateWindowExA clase=STATIC titulo=Seleccione una fila para editarla. id=-1 hwnd=00000000000D095A
+OK    CreateWindowExA clase=STATIC titulo=Vehiculo id=-1 hwnd=00000000001408B4
+OK    CreateWindowExA clase=COMBOBOX titulo= id=1300 hwnd=00000000001C087E
+OK    CreateWindowExA clase=STATIC titulo=Km totales del viaje id=-1 hwnd=00000000006E04BC
+OK    CreateWindowExA clase=EDIT titulo= id=1301 hwnd=000000000017081C
+OK    CreateWindowExA clase=STATIC titulo=Porcentaje en ciudad id=-1 hwnd=0000000000170884
+OK    CreateWindowExA clase=EDIT titulo= id=1302 hwnd=0000000000320868
+OK    CreateWindowExA clase=STATIC titulo=Porcentaje en carretera id=-1 hwnd=000000000041084E
+OK    CreateWindowExA clase=EDIT titulo= id=1303 hwnd=000000000007096C
+OK    CreateWindowExA clase=BUTTON titulo=Calcular id=1304 hwnd=000000000001097C
+OK    CreateWindowExA clase=STATIC titulo= id=1308 hwnd=000000000001097E
+OK    CreateWindowExA clase=SysListView32 titulo= id=1305 hwnd=0000000000010980
+OK    CreateWindowExA clase=STATIC titulo=Costo por km: - id=1306 hwnd=0000000000010986
+OK    CreateWindowExA clase=STATIC titulo=Costo total del viaje: - id=1307 hwnd=0000000000010988
+OK    CreateWindowExA ventana principal clase=CostosVehiculoGui hwnd=0000000000350078

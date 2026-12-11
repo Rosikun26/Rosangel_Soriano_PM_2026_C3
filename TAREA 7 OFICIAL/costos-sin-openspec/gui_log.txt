@@ -1,0 +1,77 @@
+Arranque del programa.
+InitCommonControlsEx: OK.
+Datos cargados: 0 combustibles, 0 vehiculos.
+RegisterClassEx: OK.
+WM_CREATE: inicio de creacion de controles.
+OK control 'tituloPrincipal' clase 'STATIC' id=0 HWND=0000000000130884 padre=00000000003B04E2
+OK control 'botonNavViaje' clase 'BUTTON' id=100 HWND=00000000003108A4 padre=00000000003B04E2
+OK control 'botonNavVehiculos' clase 'BUTTON' id=101 HWND=00000000000408C2 padre=00000000003B04E2
+OK control 'botonNavCombustibles' clase 'BUTTON' id=102 HWND=00000000003606B6 padre=00000000003B04E2
+OK control 'viajeEtiquetaVehiculos' clase 'STATIC' id=0 HWND=00000000002C07EA padre=00000000003B04E2
+OK control 'viajeListaVehiculos' clase 'LISTBOX' id=103 HWND=00000000002A080E padre=00000000003B04E2
+OK control 'viajeEtiquetaKm' clase 'STATIC' id=0 HWND=00000000002A0702 padre=00000000003B04E2
+OK control 'viajeKm' clase 'EDIT' id=104 HWND=0000000000200074 padre=00000000003B04E2
+OK control 'viajeEtiquetaCiudad' clase 'STATIC' id=0 HWND=00000000003F0068 padre=00000000003B04E2
+OK control 'viajeCiudad' clase 'EDIT' id=105 HWND=00000000002E07D4 padre=00000000003B04E2
+OK control 'viajeEtiquetaCarretera' clase 'STATIC' id=0 HWND=000000000031084C padre=00000000003B04E2
+OK control 'viajeCarretera' clase 'EDIT' id=106 HWND=00000000003E084E padre=00000000003B04E2
+OK control 'viajeAyudaPorcentajes' clase 'STATIC' id=0 HWND=000000000009085A padre=00000000003B04E2
+OK control 'botonCalcularViaje' clase 'BUTTON' id=107 HWND=0000000000280866 padre=00000000003B04E2
+OK control 'viajeEtiquetaResultado' clase 'STATIC' id=0 HWND=0000000000260872 padre=00000000003B04E2
+OK control 'viajeResultado' clase 'EDIT' id=108 HWND=00000000002E087A padre=00000000003B04E2
+OK control 'combEtiquetaLista' clase 'STATIC' id=0 HWND=0000000000100880 padre=00000000003B04E2
+OK control 'combLista' clase 'LISTBOX' id=109 HWND=00000000002008AA padre=00000000003B04E2
+OK control 'combAyuda' clase 'STATIC' id=0 HWND=00000000000608B6 padre=00000000003B04E2
+OK control 'combEtiquetaNombre' clase 'STATIC' id=0 HWND=00000000001908BC padre=00000000003B04E2
+OK control 'combNombre' clase 'EDIT' id=110 HWND=00000000000308CC padre=00000000003B04E2
+OK control 'combEtiquetaPrecio' clase 'STATIC' id=0 HWND=00000000000708D6 padre=00000000003B04E2
+OK control 'combPrecio' clase 'EDIT' id=111 HWND=00000000000308D8 padre=00000000003B04E2
+OK control 'botonCrearCombustible' clase 'BUTTON' id=112 HWND=00000000000308DA padre=00000000003B04E2
+OK control 'botonEditarCombustible' clase 'BUTTON' id=113 HWND=00000000000308DC padre=00000000003B04E2
+OK control 'botonBorrarCombustible' clase 'BUTTON' id=114 HWND=00000000000308E4 padre=00000000003B04E2
+OK control 'botonLimpiarCombustible' clase 'BUTTON' id=115 HWND=00000000000308E8 padre=00000000003B04E2
+OK control 'vehEtiquetaLista' clase 'STATIC' id=0 HWND=00000000000508F2 padre=00000000003B04E2
+OK control 'vehLista' clase 'LISTBOX' id=116 HWND=0000000000070918 padre=00000000003B04E2
+OK control 'vehAyuda' clase 'STATIC' id=0 HWND=0000000000030920 padre=00000000003B04E2
+OK control 'vehEtiquetaPlaca' clase 'STATIC' id=0 HWND=0000000000060922 padre=00000000003B04E2
+OK control 'vehPlaca' clase 'EDIT' id=117 HWND=0000000000030924 padre=00000000003B04E2
+OK control 'vehEtiquetaCombustible' clase 'STATIC' id=0 HWND=0000000000040926 padre=00000000003B04E2
+OK control 'vehCombustible' clase 'COMBOBOX' id=118 HWND=0000000000060928 padre=00000000003B04E2
+OK control 'vehEtiquetaSeguro' clase 'STATIC' id=0 HWND=000000000004092C padre=00000000003B04E2
+OK control 'vehSeguro' clase 'EDIT' id=119 HWND=000000000003092E padre=00000000003B04E2
+OK control 'vehEtiquetaMatricula' clase 'STATIC' id=0 HWND=0000000000030930 padre=00000000003B04E2
+OK control 'vehMatricula' clase 'EDIT' id=120 HWND=0000000000040932 padre=00000000003B04E2
+OK control 'vehEtiquetaCompra' clase 'STATIC' id=0 HWND=0000000000020934 padre=00000000003B04E2
+OK control 'vehCompra' clase 'EDIT' id=121 HWND=0000000000020936 padre=00000000003B04E2
+OK control 'vehEtiquetaResidual' clase 'STATIC' id=0 HWND=0000000000020938 padre=00000000003B04E2
+OK control 'vehResidual' clase 'EDIT' id=122 HWND=000000000002093A padre=00000000003B04E2
+OK control 'vehEtiquetaAnios' clase 'STATIC' id=0 HWND=000000000002093C padre=00000000003B04E2
+OK control 'vehAnios' clase 'EDIT' id=123 HWND=000000000002093E padre=00000000003B04E2
+OK control 'vehEtiquetaKmAnuales' clase 'STATIC' id=0 HWND=0000000000020940 padre=00000000003B04E2
+OK control 'vehKmAnuales' clase 'EDIT' id=124 HWND=0000000000020942 padre=00000000003B04E2
+OK control 'vehEtiquetaLimpieza' clase 'STATIC' id=0 HWND=0000000000020944 padre=00000000003B04E2
+OK control 'vehLimpieza' clase 'EDIT' id=125 HWND=0000000000020946 padre=00000000003B04E2
+OK control 'vehEtiquetaImprevistos' clase 'STATIC' id=0 HWND=0000000000020948 padre=00000000003B04E2
+OK control 'vehImprevistos' clase 'EDIT' id=126 HWND=000000000002094A padre=00000000003B04E2
+OK control 'vehEtiquetaRendCiudad' clase 'STATIC' id=0 HWND=000000000002094C padre=00000000003B04E2
+OK control 'vehRendCiudad' clase 'EDIT' id=127 HWND=000000000002094E padre=00000000003B04E2
+OK control 'vehEtiquetaRendCarretera' clase 'STATIC' id=0 HWND=0000000000020950 padre=00000000003B04E2
+OK control 'vehRendCarretera' clase 'EDIT' id=128 HWND=0000000000020952 padre=00000000003B04E2
+OK control 'vehEtiquetaMantKm' clase 'STATIC' id=0 HWND=0000000000020954 padre=00000000003B04E2
+OK control 'vehMantKm' clase 'EDIT' id=129 HWND=0000000000020956 padre=00000000003B04E2
+OK control 'vehEtiquetaNeumaticos' clase 'STATIC' id=0 HWND=0000000000020958 padre=00000000003B04E2
+OK control 'vehNeumaticos' clase 'EDIT' id=130 HWND=000000000002095A padre=00000000003B04E2
+OK control 'vehEtiquetaMantPesado' clase 'STATIC' id=0 HWND=000000000002095C padre=00000000003B04E2
+OK control 'vehMantPesado' clase 'EDIT' id=131 HWND=000000000002095E padre=00000000003B04E2
+OK control 'botonCrearVehiculo' clase 'BUTTON' id=132 HWND=0000000000020960 padre=00000000003B04E2
+OK control 'botonEditarVehiculo' clase 'BUTTON' id=133 HWND=0000000000020962 padre=00000000003B04E2
+OK control 'botonBorrarVehiculo' clase 'BUTTON' id=134 HWND=0000000000020964 padre=00000000003B04E2
+OK control 'botonLimpiarVehiculo' clase 'BUTTON' id=135 HWND=0000000000020966 padre=00000000003B04E2
+Seccion visible establecida: 0
+WM_CREATE: fin de creacion de controles.
+Ventana principal creada.
+Seccion visible establecida: 1
+Seccion visible establecida: 0
+Seccion visible establecida: 1
+Seccion visible establecida: 2
+Fin del programa.
