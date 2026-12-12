@@ -1,0 +1,13 @@
+Juego de ajedrez en C con ncurses - Cambio 1: tablero y movimiento basico
+
+- Tablero de 8x8 dibujado en la terminal con casillas claras y oscuras alternadas, y coordenadas (a-h y 1-8) en los bordes.
+- Las 32 piezas en su posicion inicial. Letras: K rey, Q dama, R torre, B alfil, N caballo, P peon. Mayusculas para blancas y minusculas para negras.
+- Dos jugadores en el mismo teclado, empiezan las blancas y los turnos se alternan.
+- Un cursor que se mueve por el tablero con las flechas.
+- Enter selecciona una pieza propia y despues Enter en una casilla destino la mueve. Esc cancela la seleccion.
+- Se muestra de quien es el turno y los controles en pantalla.
+- Por ahora cualquier pieza se puede mover a cualquier casilla vacia o con pieza rival (las reglas de movimiento de cada pieza son otro cambio). No se puede mover una pieza del rival ni capturar una propia.
+- Q para salir y restaurar la terminal.
+- Codigo en varios archivos dentro de src/ y un Makefile con gcc y -lncurses. Comentarios en espanol. Debe funcionar en Ubuntu (WSL).
+
+

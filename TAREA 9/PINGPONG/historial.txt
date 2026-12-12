@@ -1,0 +1,14 @@
+MATCH
+DATE 2026-12-11 22:20:54
+MODE 1
+LEFT Rosy
+RIGHT Computadora
+FINAL 0 7
+POINT 1 0 1 Computadora
+POINT 2 0 2 Computadora
+POINT 3 0 3 Computadora
+POINT 4 0 4 Computadora
+POINT 5 0 5 Computadora
+POINT 6 0 6 Computadora
+POINT 7 0 7 Computadora
+END
